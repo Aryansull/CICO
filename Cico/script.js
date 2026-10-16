@@ -349,9 +349,9 @@ function generatePreview() {
     // Garis pemisah disesuaikan agar pas di kotak WhatsApp
     const divider = `────────────────────────`;
 
-    let textOut = `*⚡ CHECK IN & CHECK OUT ⚡*\n`;
+    let textOut = `*CHECK IN & CHECK OUT*\n`;
     textOut += `${divider}\n`;
-    textOut += `📅 *${hariTgl}*\n\n`;
+    textOut += `*${hariTgl}*\n\n`;
     textOut += `*JENIS LAPORAN : ${jenisLap}*\n`;
     textOut += `${padLabel('Project')} : ${project}\n`;
     textOut += `${padLabel('Pic On Site')} : ${pic}\n`;
